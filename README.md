@@ -55,3 +55,7 @@ python3 scripts/history.py review --offline # 离线查看原判断和已有复�
 ```
 
 脚本负责取数和记录，Codex 根据 [SKILL.md](SKILL.md) 完成分析。默认市场支持最多 7 天的分钟线自动核对，其他市场或更长时间窗需另查行情。更多命令和字段见[记录与复盘](references/history.md)。
+
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)，版权归 Bytevale 所有。

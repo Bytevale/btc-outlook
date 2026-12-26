@@ -1,0 +1,4 @@
+interface:
+  display_name: "BTC 短线走势预判"
+  short_description: "先核对上次预判，结合实时量价与合约持仓分析 BTC 走势并保存新判断"
+  default_prompt: "用 $btc-outlook 先复盘上次预判，再分析 BTC 未来 24～48 小时的走势，给出关键位和失效条件并保存。"

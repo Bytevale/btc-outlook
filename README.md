@@ -27,10 +27,10 @@
 
 ## 安装与使用
 
-需要 Codex、Python 3.9+ 和支持 `fcntl` 的环境（Linux、macOS 或 WSL）。脚本只用 Python 标准库，行情来自币安公开接口，无需交易所密钥。克隆私有仓库需要有读取权限的 GitHub 账号。
+需要 Codex、Git、Python 3.9+ 和支持 `fcntl` 的环境（Linux、macOS 或 WSL）。脚本只用 Python 标准库，行情来自币安公开接口，无需交易所密钥。
 
 ```bash
-gh repo clone Bytevale/btc-outlook "$HOME/.codex/skills/btc-outlook"
+git clone https://github.com/Bytevale/btc-outlook.git "$HOME/.codex/skills/btc-outlook"
 ```
 
 在 Codex 中新开对话，直接输入以下任意一句：
